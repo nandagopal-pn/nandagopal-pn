@@ -3,7 +3,11 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+- 💡 <em><em>✏️ Hey, I'm Nandagopal! 👋
+
+I'm a Full Stack Developer who enjoys turning ideas into functional, real-world applications. I build, experiment and solve problems using technology, with a focus on creating things that are practical, useful and well-designed.
+
+Working with Python, Django & React, always pushing ideas beyond just code. 💻🚀</em></em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
