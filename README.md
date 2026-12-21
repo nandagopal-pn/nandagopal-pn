@@ -46,7 +46,7 @@ Working with Python, Django & React, always pushing ideas beyond just code. 💻
 <p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
 
 ## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20nandagopal-pn" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/your-handle](https://www.linkedin.com/in/nandagopal-pn-212004n" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=nandagopalpn3@gmail.com&amp;su=Connecting%20with%20nandagopal-pn" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
 <div align="center">
   <!---->
@@ -54,4 +54,4 @@ Working with Python, Django & React, always pushing ideas beyond just code. 💻
 
 <p align="center"><sub>nandagopal-pn</sub></p>
 
-<p align="center"><sub>nandagopal-pn · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=nandagopal-pn">GitSkins</a></sub></p>
+<p align="center"><sub>nandagopal-pn · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Python full stack developer</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=nandagopal-pn">GitSkins</a></sub></p>
